@@ -1,0 +1,6 @@
+{
+  "name": "ScrollFrame Sync",
+  "description": "Interactive scroll-driven video playback controller with smooth frame synchronization, idle detection, scroll-synced captions, and performance metrics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
